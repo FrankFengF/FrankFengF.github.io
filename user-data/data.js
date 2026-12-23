@@ -80,6 +80,32 @@ skills: {
     ,
   "research":[
     {
+      "title": "Harvard T.H. Chan School of Public Health",
+      "duration": "Sep 2026 - Present",
+      "subtitle": "Master's Thesis · Antibody Signals Beyond Age and Sex Across Diseases · Advisor: Junwei Lu",
+      "details": [
+        "Investigated which diseases carry a plasma IgG antibody signal beyond age and sex, using MIPSA profiles covering ~15,000 human proteins from Mass General Brigham Biobank.",
+        "Fitted L2-penalized logistic regression and Random Forest with nested cross-validation, measuring the gain in pooled out-of-fold AUC over an age-and-sex baseline.",
+        "Assessed gains by paired bootstrap with Benjamini–Hochberg correction; found disease-associated proteins with Fisher's exact and age- and sex-stratified hypergeometric tests.",
+        "Found significant AUC gains of 0.09–0.12 in 4 of 88 diseases (SLE, chronic liver disease, cirrhosis, type 1 diabetes); recovered the SLE autoantigen RO60 and flagged ST8SIA4 as a new candidate (BH-adjusted P = 0.004)."
+      ],
+      "tags": ["Biostatistics","Machine Learning","Proteomics"],
+      "icon": "dna"
+    },
+    {
+      "title": "Harvard T.H. Chan School of Public Health",
+      "duration": "Mar 2026 - Present",
+      "subtitle": "Graduate Research Assistant · Peptide 3D Structure and Seroprevalence · Advisor: Junwei Lu",
+      "details": [
+        "Investigated whether peptide structures add predictive information beyond sequence features, using the 253K peptide library and PhIP-seq seroprevalence data.",
+        "Built a scalable GPU pipeline using ESMFold to predict peptide structures, and RFDiffusion and ESM-IF1 to extract pairwise residue embeddings.",
+        "Benchmarked sequence- and structure-based representations with Transformer and traditional classifiers, reaching a preliminary test AUROC of 0.75.",
+        "Identified epitope sequences using BLAST and Fisher's exact test; a candidate CHIKV epitope distinguished seropositive from seronegative individuals with an AUC of 0.97."
+      ],
+      "tags": ["PhIP-seq","ESMFold","Transformers"],
+      "icon": "flask"
+    },
+    {
       "title": "Emory University",
       "duration": "Nov 2023 - May 2025",
       "subtitle": "Undergraduate Researcher",
@@ -237,10 +263,7 @@ export const contactLinks = data.contactLinks
 
 export const selectedProjects = [
   "Drug-drug-interaction-prediction",
-  "Greg-Rutkowski-influence-on-Stable-Diffusion",
-  "gen_ai_stablediffusion_nightshade",
   "Airbnb-Price-Prediction",
-  "Cat-Breed-Classifier-with-Grad-CAM-visualization",
   "antibody_signal_across_diseases",
   "AC215_Toktik"
 ];
@@ -250,7 +273,7 @@ export const manualProjects = [
   {
     name: "VectorScan peptide library design",
     description:
-      "Finds sequences (and clusters of similar sequences) in the VectorScan PhIP-seq library whose peptides are reactive in more people than peptides that do not carry them, and identifies which organisms carry them. Pipeline: k-mer seeds with rank-sum tests, BLAST variant search, regions, cross-family search and split-half validation, developed on the CDC territories cohort (62 people).",
+      "Identifies sequences in the VectorScan PhIP-seq library whose peptides are reactive in more people, and the organisms carrying them. Developed on the CDC territories cohort (62 people).",
     language: "Python",
     status: "Ongoing",
   },
