@@ -242,8 +242,18 @@ export const selectedProjects = [
   "Airbnb-Price-Prediction",
   "Cat-Breed-Classifier-with-Grad-CAM-visualization",
   "antibody_signal_across_diseases",
-  "AC215_Toktik",
-  "Vectorscan_peptide_librarydesign"
+  "AC215_Toktik"
+];
+
+// Projects that are not (yet) public on GitHub, shown as static cards
+export const manualProjects = [
+  {
+    name: "VectorScan peptide library design",
+    description:
+      "Finds sequences (and clusters of similar sequences) in the VectorScan PhIP-seq library whose peptides are reactive in more people than peptides that do not carry them, and identifies which organisms carry them. Pipeline: k-mer seeds with rank-sum tests, BLAST variant search, regions, cross-family search and split-half validation, developed on the CDC territories cohort (62 people).",
+    language: "Python",
+    status: "Ongoing",
+  },
 ];
 
 export const publications = [

@@ -11,7 +11,7 @@ import { html, render } from "https://unpkg.com/lit-html?module";
 
 import { URLs } from "./user-data/urls.js";
 
-import { selectedProjects } from "../user-data/data.js";
+import { selectedProjects, manualProjects } from "../user-data/data.js";
 
 import { publications } from "./user-data/data.js";
 
@@ -156,10 +156,29 @@ function populateBlogs(items, id) {
 
 function populateRepo(items, id) {
   const projectdesign = document.getElementById(id);
-  if (!projectdesign || !items?.length) return;
+  if (!projectdesign) return;
+  const manualCards = (id === "repos" ? manualProjects : []).map(
+    (item) => html`
+      <div class="repo-card">
+        <div class="repo-link">
+          <p class="repo-heading">${item.name}</p>
+          <p class="repo-description">${item.description}</p>
+          <div class="stats-row">
+            <div class="language-div">
+              <span class="language-dot"></span>
+              ${item.language}
+            </div>
+            <div class="stats-div">🚧 ${item.status}</div>
+          </div>
+        </div>
+      </div>
+    `
+  );
+  if (!items?.length && !manualCards.length) return;
 
   const repoTemplate = html`
     <div class="repo-wrapper">
+      ${manualCards}
       ${items.map(
         (item) => html`
           <div class="repo-card">
