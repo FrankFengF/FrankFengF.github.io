@@ -82,7 +82,7 @@ skills: {
     {
       "title": "Harvard T.H. Chan School of Public Health",
       "duration": "Sep 2026 - Present",
-      "subtitle": "Master's Thesis · Antibody Signals Beyond Age and Sex Across Diseases · Advisor: Junwei Lu",
+      "subtitle": "Master's Thesis",
       "details": [
         "Investigated which diseases carry a plasma IgG antibody signal beyond age and sex, using MIPSA profiles covering ~15,000 human proteins from Mass General Brigham Biobank.",
         "Fitted L2-penalized logistic regression and Random Forest with nested cross-validation, measuring the gain in pooled out-of-fold AUC over an age-and-sex baseline.",
@@ -95,7 +95,7 @@ skills: {
     {
       "title": "Harvard T.H. Chan School of Public Health",
       "duration": "Mar 2026 - Present",
-      "subtitle": "Graduate Research Assistant · Peptide 3D Structure and Seroprevalence · Advisor: Junwei Lu",
+      "subtitle": "Graduate Research Assistant",
       "details": [
         "Investigated whether peptide structures add predictive information beyond sequence features, using the 253K peptide library and PhIP-seq seroprevalence data.",
         "Built a scalable GPU pipeline using ESMFold to predict peptide structures, and RFDiffusion and ESM-IF1 to extract pairwise residue embeddings.",
@@ -265,7 +265,8 @@ export const selectedProjects = [
   "Drug-drug-interaction-prediction",
   "Airbnb-Price-Prediction",
   "antibody_signal_across_diseases",
-  "AC215_Toktik"
+  "AC215_Toktik",
+  "gen_ai_stablediffusion_nightshade"
 ];
 
 // Projects that are not (yet) public on GitHub, shown as static cards
