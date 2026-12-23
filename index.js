@@ -39,7 +39,9 @@ async function fetchReposFromGit(url) {
     console.log("All repos:", items.map(repo => repo.name));
     
     items = items.filter(repo =>
-      selectedProjects.includes(repo.name)
+      selectedProjects.some(
+        (name) => name.toLowerCase() === repo.name.toLowerCase()
+      )
     );
     
     console.log("Filtered repos:", items.map(repo => repo.name));

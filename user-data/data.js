@@ -240,7 +240,10 @@ export const selectedProjects = [
   "Greg-Rutkowski-influence-on-Stable-Diffusion",
   "gen_ai_stablediffusion_nightshade",
   "Airbnb-Price-Prediction",
-  "Cat-Breed-Classifier-with-Grad-CAM-visualization"
+  "Cat-Breed-Classifier-with-Grad-CAM-visualization",
+  "antibody_signal_across_diseases",
+  "AC215_Toktik",
+  "Vectorscan_peptide_librarydesign"
 ];
 
 export const publications = [
