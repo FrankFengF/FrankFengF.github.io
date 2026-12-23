@@ -274,7 +274,7 @@ export const manualProjects = [
   {
     name: "VectorScan peptide library design",
     description:
-      "Identifies sequences in the VectorScan PhIP-seq library whose peptides are reactive in more people, and the organisms carrying them. Developed on the CDC territories cohort (62 people).",
+      "Identifies sequences in the VectorScan PhIP-seq library whose peptides are reactive in more people, and the organisms carrying them.",
     language: "Python",
     status: "Ongoing",
   },
